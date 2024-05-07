@@ -18,7 +18,10 @@ Requirements:
 *    Manage Traveler (CRUD)
 *    Accept or decline requests by the Traveler (CRUD)
 *    Show the history of traveler requests in all appointments
-*
-*Traveler User:
 
+Traveler User:
+*    Login/ Logout.
+*    Can view and filter appointments.
+*    Send a request to the admin with the required appointment.
+*    Show ahistory of appointment searches related to his account only
 
