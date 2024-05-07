@@ -2,6 +2,12 @@
 bq.  Actors(2types of users):
 *           Admin
 *           Traveler
-***
-Requirements
+
+Requirements:
+*  • Admin and Traveler must first log into the “Bus Booking” dashboard.
+*  • Admin can manage the bus appointments ( add, update, delete, and list).
+*  • Each appointment has a specific number of travelers.
+*  • Admin can manage travelers ( add, update, delete, and list).
+*  • Travelers can request an appointment.
+*  • Travelers can show the requested appointments.
 
