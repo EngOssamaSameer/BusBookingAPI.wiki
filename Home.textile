@@ -1,5 +1,5 @@
  Bus Booking Dashboard
 bq.  Actors(2types of users):
-          Admin
-          Traveler
-***
+*           Admin
+*           Traveler
+
